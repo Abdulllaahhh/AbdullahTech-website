@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdullah Tech — Web & System Development</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ─── LANGUAGE SELECTOR POPUP ─── -->
+  <div class="lang-overlay" id="langOverlay">
+    <div class="lang-box">
+      <div class="lang-logo">
+        <img src="ChatGPT_Image_Mar_2__2026__03_49_25_AM.png" alt="Abdullah Tech">
+      </div>
+      <h2 class="lang-title">Welcome / بەخێربێن</h2>
+      <p class="lang-sub">Choose your language / زمانەکەت هەڵبژێرە</p>
+      <div class="lang-options">
+        <button class="lang-btn" onclick="setLang('en')">
+          <span class="lang-flag">🇬🇧</span>
+          <span class="lang-name">English</span>
+          <span class="lang-native">English</span>
+        </button>
+        <button class="lang-btn" onclick="setLang('ku')">
+          <span class="lang-flag">🌙</span>
+          <span class="lang-name">Kurdish</span>
+          <span class="lang-native">کوردی</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ─── NAV ─── -->
+  <nav>
+    <div class="nav-logo">
+      <img src="mlogo.png" alt="Abdullah Tech Logo">
+    </div>
+    <ul class="nav-links">
+      <li><a href="#services" data-en="Services" data-ku="خزمەتگوزاریەکان">Services</a></li>
+      <li><a href="#about" data-en="About" data-ku="دەربارەی">About</a></li>
+      <li><a href="#stack" data-en="Stack" data-ku="تەکنەلۆژیا">Stack</a></li>
+      <li><a href="#contact" data-en="Contact" data-ku="پەیوەندی">Contact</a></li>
+    </ul>
+    <button class="lang-toggle" id="langToggle" onclick="toggleLang()">
+      <span id="langToggleText">🌐 KU</span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid-lines"></div>
+
+    <div class="hero-left">
+      <div class="hero-tag" data-en="Web & System Developer" data-ku="دەڤەلۆپەری ویب و سیستەم">Web & System Developer</div>
+      <h1 class="hero-name">
+        Abdullah<br>
+        <span class="gold">Fadhil</span><br>
+        Sulaiman
+      </h1>
+      <div class="hero-company">Abdullah Tech</div>
+      <p class="hero-desc" data-en="Building powerful websites and custom systems for companies, markets, and businesses of every scale. Clean code. Smart solutions. Delivered with precision." data-ku="دروستکردنی ویبسایتی بەهێز و سیستەمی تایبەت بۆ کۆمپانیاکان، بازاڕەکان، و بزنسە جۆراوجۆرەکان. کۆدی ڕوون. چارەسەری زیرەک. گەیاندن بە تەواوی.">
+        Building powerful websites and custom systems for companies, markets, and businesses of every scale. Clean code. Smart solutions. Delivered with precision.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary" data-en="Start a Project" data-ku="پرۆژەیەک دەست پێبکە">Start a Project</a>
+        <a href="#services" class="btn-secondary" data-en="My Services" data-ku="خزمەتگوزاریەکانم">My Services</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="photo-frame">
+        <img src="IMG_0919.JPG" alt="Abdullah Fadhil Sulaiman">
+        <div class="photo-badge">
+          <div class="num">22</div>
+          <div class="lbl" data-en="Years Old" data-ku="ساڵ تەمەن">Years Old</div>
+        </div>
+        <div class="floating-stat">
+          <div class="s-num">∞</div>
+          <div class="s-lbl" data-en="Ideas" data-ku="بیرۆکەکان">Ideas</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span data-en="Scroll to explore" data-ku="بخوڵقێنە بۆ بینین">Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ─── SERVICES ─── -->
+  <section id="services">
+    <div class="section-header reveal">
+      <div class="section-tag" data-en="What I Build" data-ku="چی دروست دەکەم">What I Build</div>
+      <h2 class="section-title">
+        <span data-en="Services &amp; " data-ku="خزمەتگوزاری و ">Services &amp; </span><span class="gold" data-en="Solutions" data-ku="چارەسەرەکان">Solutions</span>
+      </h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <div class="service-icon">🌐</div>
+        <div class="service-title" data-en="Website Development" data-ku="دروستکردنی ویبسایت">Website Development</div>
+        <p class="service-desc" data-en="Stunning, fast, and responsive websites tailored to your brand — from landing pages to full corporate portals." data-ku="ویبسایتی جوان، خێرا، و ڕێسپانسیڤ کە گونجاو بۆ براندتە — لە لاپەڕەی داهاتوو تا پۆرتاڵی تەواوی کۆمپانیا.">Stunning, fast, and responsive websites tailored to your brand — from landing pages to full corporate portals.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.1s">
+        <div class="service-num">02</div>
+        <div class="service-icon">⚙️</div>
+        <div class="service-title" data-en="Custom Systems" data-ku="سیستەمی تایبەت">Custom Systems</div>
+        <p class="service-desc" data-en="Management systems, dashboards, ERP tools, and internal platforms — built exactly for your workflow." data-ku="سیستەمی بەڕێوەبردن، داشبۆرد، ئامرازی ERP، و پلاتفۆرمی ناوخۆیی — دروستکراو بۆ شێوازی کارکردنت.">Management systems, dashboards, ERP tools, and internal platforms — built exactly for your workflow.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.2s">
+        <div class="service-num">03</div>
+        <div class="service-icon">🛒</div>
+        <div class="service-title" data-en="E-Commerce Stores" data-ku="فرۆشگای ئەلیکترۆنی">E-Commerce Stores</div>
+        <p class="service-desc" data-en="Full-featured online stores with inventory management, payment integration, and analytics." data-ku="فرۆشگای ئۆنلاینی تەواو لەگەڵ بەڕێوەبردنی کاڵا، یەکگرتنی پارەدان، و شیکاری داتا.">Full-featured online stores with inventory management, payment integration, and analytics.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.3s">
+        <div class="service-num">04</div>
+        <div class="service-icon">📱</div>
+        <div class="service-title" data-en="Mobile-First Design" data-ku="دیزاینی موبایل-فێرست">Mobile-First Design</div>
+        <p class="service-desc" data-en="Every project is built to perform perfectly on all screens — phones, tablets, and desktops." data-ku="هەر پرۆژەیەک دروست دەکرێت بۆ ئەوەی لە هەموو شاشەکاندا بە تەواوی کار بکات — مۆبایل، تابلێت، و کۆمپیوتەر.">Every project is built to perform perfectly on all screens — phones, tablets, and desktops.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.4s">
+        <div class="service-num">05</div>
+        <div class="service-icon">🏢</div>
+        <div class="service-title" data-en="Business Solutions" data-ku="چارەسەری بزنس">Business Solutions</div>
+        <p class="service-desc" data-en="CRM platforms, booking systems, HR tools, and any custom business automation your company needs." data-ku="پلاتفۆرمی CRM، سیستەمی بووک، ئامرازی HR، و هەر ئۆتۆمەیشنی بزنسی کە کۆمپانیاکەت پێویستی پێیە.">CRM platforms, booking systems, HR tools, and any custom business automation your company needs.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.5s">
+        <div class="service-num">06</div>
+        <div class="service-icon">🚀</div>
+        <div class="service-title" data-en="Launch & Support" data-ku="ئەرسەلاندن و پشتگیری">Launch & Support</div>
+        <p class="service-desc" data-en="From deployment and hosting to ongoing maintenance — I stay with you long after launch." data-ku="لە دیپلۆیمێنت و هۆستینگ تا چاکسازیی بەردەوام — من لەگەڵت دەمێنمەوە دوای ئەرسەلاندنیش.">From deployment and hosting to ongoing maintenance — I stay with you long after launch.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section id="about">
+    <div class="about-text reveal">
+      <div class="section-tag" data-en="Who I Am" data-ku="کێم">Who I Am</div>
+      <h2 class="section-title" style="margin-bottom:24px">
+        <span data-en="Built on " data-ku="دروستکراو لەسەر ">Built on </span><span class="gold" data-en="Passion" data-ku="مەحەبەت">Passion</span><br>
+        <span data-en="& Precision" data-ku="و تەواوی">& Precision</span>
+      </h2>
+      <p class="hero-desc" data-en="I'm Abdullah, a 22-year-old developer from Iraq with a passion for building digital products that actually work. I founded Abdullah Tech to offer businesses a single reliable partner for any web or system project — no matter the industry or scale." data-ku="من عەبدوڵڵام، دەڤەلۆپەرێکی ٢٢ ساڵە لە عێراق کە مەحەبەتم بۆ دروستکردنی بەرهەمی دیجیتاڵی هەیە کە ڕاستەقینە کار دەکەن. من Abdullah Tech دامەزراند بۆ ئەوەی کۆمپانیاکان هاوبەشێکی متمانەپێکراو بدەمێ بۆ هەر پرۆژەیەکی ویب یان سیستەم.">
+        I'm Abdullah, a 22-year-old developer from Iraq with a passion for building digital products that actually work. I founded Abdullah Tech to offer businesses a single reliable partner for any web or system project — no matter the industry or scale.
+      </p>
+      <div class="about-values">
+        <div class="value-item">
+          <div class="value-icon">⚡</div>
+          <div>
+            <div class="value-title" data-en="Fast Delivery" data-ku="گەیاندنی خێرا">Fast Delivery</div>
+            <div class="value-desc" data-en="I work efficiently without cutting corners — your deadline is my deadline." data-ku="بە کارایی کار دەکەم بەبێ کەمکردنەوەی کوالیتی — مۆهلەتی تۆ مۆهلەتی منە.">I work efficiently without cutting corners — your deadline is my deadline.</div>
+          </div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon">🎯</div>
+          <div>
+            <div class="value-title" data-en="Client-Focused" data-ku="تەرکیز لەسەر کڕیار">Client-Focused</div>
+            <div class="value-desc" data-en="Every decision is made with your business goals in mind, not just aesthetics." data-ku="هەر بڕیارێک دەدرێت بە ئامانجەکانی بزنسەکەت لە بیر، نە تەنها دیزاین.">Every decision is made with your business goals in mind, not just aesthetics.</div>
+          </div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon">🔒</div>
+          <div>
+            <div class="value-title" data-en="Quality Code" data-ku="کۆدی کوالیتی">Quality Code</div>
+            <div class="value-desc" data-en="Clean, maintainable, scalable code that grows with your business." data-ku="کۆدی ڕوون، ئاسان چاکسازی، و فراوانبوونی کە لەگەڵ بزنسەکەت گەشە دەکات.">Clean, maintainable, scalable code that grows with your business.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-visual reveal">
+      <div class="big-number">AT</div>
+      <div class="about-stats">
+        <div class="stat-box">
+          <div class="num">100%</div>
+          <div class="lbl" data-en="Commitment" data-ku="پابەندبوون">Commitment</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">∞</div>
+          <div class="lbl" data-en="Solutions" data-ku="چارەسەرەکان">Solutions</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">24/7</div>
+          <div class="lbl" data-en="Support" data-ku="پشتگیری">Support</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">0</div>
+          <div class="lbl" data-en="Compromises" data-ku="چاوپۆشی">Compromises</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TECH STACK ─── -->
+  <section id="stack">
+    <div class="section-header reveal">
+      <div class="section-tag" data-en="Technologies" data-ku="تەکنەلۆژیاکان">Technologies</div>
+      <h2 class="section-title">
+        <span data-en="My " data-ku="">My </span><span class="gold" data-en="Tech Stack" data-ku="تەکنەلۆژیاکانم">Tech Stack</span>
+      </h2>
+    </div>
+    <div class="stack-grid reveal">
+      <span class="tech-pill">HTML5</span>
+      <span class="tech-pill">CSS3</span>
+      <span class="tech-pill">JavaScript</span>
+      <span class="tech-pill">React</span>
+      <span class="tech-pill">Node.js</span>
+      <span class="tech-pill">PHP</span>
+      <span class="tech-pill">Laravel</span>
+      <span class="tech-pill">MySQL</span>
+      <span class="tech-pill">MongoDB</span>
+      <span class="tech-pill">WordPress</span>
+      <span class="tech-pill">REST APIs</span>
+      <span class="tech-pill">Git</span>
+      <span class="tech-pill">Figma</span>
+      <span class="tech-pill">Docker</span>
+      <span class="tech-pill">Linux</span>
+      <span class="tech-pill">Vue.js</span>
+      <span class="tech-pill">Python</span>
+      <span class="tech-pill">Firebase</span>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="section-tag" style="justify-content:center;margin-bottom:16px">
+        <span data-en="Get In Touch" data-ku="پەیوەندیم پێوە بکە" style="color:var(--gold);font-size:10px;letter-spacing:4px;text-transform:uppercase">Get In Touch</span>
+      </div>
+      <h2 class="contact-title reveal">
+        <span data-en="Let's Build" data-ku="با دروست بکەین">Let's Build</span><br>
+        <span style="color:var(--gold)" data-en="Something Great" data-ku="شتێکی نایاب">Something Great</span>
+      </h2>
+      <p class="contact-sub reveal" data-en="Have a project in mind? Whether it's a website, system, or something entirely new — reach out and let's make it real." data-ku="پرۆژەیەکت لە بیرە؟ چ ویبسایت بێت، چ سیستەم، چ شتێکی تازەی تر — پەیوەندیم پێوە بکە با ئەمان ڕاستی بکەین.">
+        Have a project in mind? Whether it's a website, system, or something entirely new — reach out and let's make it real.
+      </p>
+      <div class="contact-cards reveal">
+        <a href="mailto:abdullah@abdullahtech.com" class="contact-card">
+          <span class="cc-icon">✉️</span>
+          <span class="cc-label" data-en="Email" data-ku="ئیمەیڵ">Email</span>
+          <span class="cc-val" data-en="Get in Touch" data-ku="پەیوەندی بکە">Get in Touch</span>
+        </a>
+        <a href="https://wa.me" class="contact-card">
+          <span class="cc-icon">💬</span>
+          <span class="cc-label" data-en="WhatsApp" data-ku="واتساپ">WhatsApp</span>
+          <span class="cc-val" data-en="Chat Now" data-ku="ئێستا چات بکە">Chat Now</span>
+        </a>
+        <a href="#" class="contact-card">
+          <span class="cc-icon">💼</span>
+          <span class="cc-label" data-en="LinkedIn" data-ku="لینکدین">LinkedIn</span>
+          <span class="cc-val" data-en="Connect" data-ku="پەیوەندی">Connect</span>
+        </a>
+        <a href="#" class="contact-card">
+          <span class="cc-icon">📸</span>
+          <span class="cc-label" data-en="Instagram" data-ku="ئینستاگرام">Instagram</span>
+          <span class="cc-val" data-en="Follow" data-ku="فۆڵۆ بکە">Follow</span>
+        </a>
+      </div>
+      <a href="https://www.facebook.com/profile.php?id=61552252270505" class="btn-primary reveal" data-en="Start Your Project →" data-ku="← پرۆژەکەت دەست پێبکە">Start Your Project →</a>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <span>© 2026 <span class="gold">Abdullah Tech</span>. <span data-en="All rights reserved." data-ku="هەموو مافەکان پارێزراون.">All rights reserved.</span></span>
+    <span data-en="Abdullah Fadhil Sulaiman — Web &amp; System Developer" data-ku="عەبدوڵڵا فاضڵ سلێمان — دەڤەلۆپەری ویب و سیستەم">Abdullah Fadhil Sulaiman — Web &amp; System Developer</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
